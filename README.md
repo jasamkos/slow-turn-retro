@@ -51,4 +51,8 @@ Prints the metrics and whether the hook would fire.
 python3 -m unittest discover -s . -p 'test_*.py'
 ```
 
+## License
+
+MIT, see `LICENSE`.
+
 State directory defaults to `./state` next to the script; override with `SLOW_TURN_RETRO_STATE`.
